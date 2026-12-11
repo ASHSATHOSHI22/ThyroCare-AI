@@ -1,0 +1,53 @@
+# Python & Flask
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment secrets & local databases
+.env
+.env.local
+.env.*.local
+*.db
+*.sqlite
+*.sqlite3
+
+# Private user uploads & runtime ML caches
+backend/private_uploads/originals/*
+!backend/private_uploads/originals/.gitkeep
+backend/private_uploads/annotated/*
+!backend/private_uploads/annotated/.gitkeep
+backend/models/.ultralytics_cache/
+
+# Frontend / Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Jupyter & Datasets
+.ipynb_checkpoints/
+dataset/
+datasets/
+capstone dataset/
+TN5000*/
+THYROID/
+*.7z
+*.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

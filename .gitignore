@@ -1,0 +1,56 @@
+# Datasets, Training Outputs & Archives
+dataset/
+datasets/
+capstone dataset/
+yolo_dataset/
+TN5000*/
+THYROID/
+*.7z
+*.zip
+*.tar.gz
+
+# Python & Flask
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+ENV/
+env/
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Secrets, Databases & Generated Reports
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+*.log
+
+# Private Medical Images & Runtime ML Caches
+ThyroCare-AI/backend/private_uploads/originals/*
+!ThyroCare-AI/backend/private_uploads/originals/.gitkeep
+ThyroCare-AI/backend/private_uploads/annotated/*
+!ThyroCare-AI/backend/private_uploads/annotated/.gitkeep
+ThyroCare-AI/backend/models/.ultralytics_cache/
+
+# Frontend / Node.js
+node_modules/
+dist/
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
